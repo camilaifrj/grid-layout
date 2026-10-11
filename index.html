@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>grid timmy & camila</title>
+</head>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  nav,
+  section,
+  main,
+  header,
+  footer {
+    background-color: black;
+    color: aliceblue;
+    border: solid 1px black;
+  }
+
+  .container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 200px repeat(3, 1fr);
+    grid-template-areas:
+      "menu menu menu menu"
+      "nav main main main"
+      "nav section-1 section-2 section-3"
+      "footer footer footer footer";
+    gap: 20px;
+
+
+  }
+
+  .section-3 {
+    grid-area: section-3;
+    padding: 40px 20px;
+    background-color: #560072;
+  }
+
+  .section-2 {
+    grid-area: section-2;
+    padding: 40px 20px;
+    background-color: #800080;
+  }
+
+  .section-1 {
+    grid-area: section-1;
+    padding: 40px 20px;
+    background-color: #A90072;
+  }
+
+  .main {
+    grid-area: main;
+    padding: 40px 20px;
+    background-color: #2A0048;
+  }
+
+  .nav {
+    grid-area: nav;
+    padding: 40px 20px;
+  }
+
+  .header {
+    grid-area: menu;
+    padding: 20px 40px;
+    background-color: #D50048;
+  }
+
+  .footer {
+    grid-area: footer;
+    padding: 20px 40px;
+    background-color: #D50048;
+  }
+
+  img {
+    text-align: center;
+  }
+</style>
+
+<body>
+  <div class="container">
+    <header class="header">
+      header
+    </header>
+
+    <nav class="nav">
+      <h1>nav</h1>
+
+      <img src="https://images3.memedroid.com/images/UPLOADED29/65c9cca3c0afa.jpeg" alt="gato" width="68px" height="68px">
+    </nav>
+    <main class="main">main</main>
+
+
+    <section class="section-1">section</section>
+    <section class="section-2">section</section>
+    <section class="section-3">section</section>
+
+    <footer class="footer">footer</footer>
+  </div>
+</body>
+
+</html>
